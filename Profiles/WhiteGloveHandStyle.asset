@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75823c0ae8dd5c546a60bf47b2d66294, type: 3}
+  m_Name: WhiteGloveHandStyle
+  m_EditorClassIdentifier: 
+  _primaryColor: {r: 1, g: 1, b: 1, a: 1}
+  _secondaryColor: {r: 1, g: 1, b: 1, a: 1}
+  _baseColor: {r: 1, g: 1, b: 1, a: 1}
+  _topColor: {r: 0.98, g: 0.98, b: 0.99, a: 1}
+  _bottomColor: {r: 0.86, g: 0.87, b: 0.89, a: 1}
+  _outlineColor: {r: 0.45, g: 0.46, b: 0.48, a: 1}
+  _outlineOpacity: 1
+  _outlineWidth: 0.0018
+  _wristFade: 0
+  _glowColor: {r: 1, g: 1, b: 1, a: 1}
+  _opacity: 1
+  _globalOpacity: 1
+  _keywords: []

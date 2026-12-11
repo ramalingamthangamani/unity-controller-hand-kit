@@ -1,0 +1,29 @@
+{
+    "name": "ControllerHandKit.Adapters.Meta.Editor",
+    "rootNamespace": "ControllerHandKit.Adapters.Meta.EditorTools",
+    "references": [
+        "ControllerHandKit",
+        "ControllerHandKit.Adapters.Meta",
+        "ControllerHandKit.Editor",
+        "Oculus.Interaction"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "CONTROLLERHANDKIT_META"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.meta.xr.sdk.interaction",
+            "expression": "",
+            "define": "CONTROLLERHANDKIT_META"
+        }
+    ],
+    "noEngineReferences": false
+}

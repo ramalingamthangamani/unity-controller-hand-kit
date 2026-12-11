@@ -1,0 +1,20 @@
+{
+  "name": "com.ram.controller-hand-kit",
+  "version": "1.0.0",
+  "displayName": "Controller Hand Kit",
+  "description": "Replaces plastic VR controller meshes with stylized gloved hands driven by controller poses. Zero SDK dependencies in Runtime; optional Meta XR Interaction SDK adapter and white-glove hand material tooling auto-enable when installed.",
+  "unity": "6000.0",
+  "keywords": [
+    "vr",
+    "xr",
+    "hands",
+    "controllers",
+    "meta",
+    "interaction"
+  ],
+  "author": {
+    "name": "Ram"
+  },
+  "dependencies": {},
+  "license": "MIT"
+}

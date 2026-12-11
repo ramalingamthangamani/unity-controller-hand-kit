@@ -1,0 +1,25 @@
+{
+    "name": "ControllerHandKit.Adapters.Meta",
+    "rootNamespace": "ControllerHandKit.Adapters.Meta",
+    "references": [
+        "ControllerHandKit",
+        "Oculus.Interaction"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "CONTROLLERHANDKIT_META"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.meta.xr.sdk.interaction",
+            "expression": "",
+            "define": "CONTROLLERHANDKIT_META"
+        }
+    ],
+    "noEngineReferences": false
+}
