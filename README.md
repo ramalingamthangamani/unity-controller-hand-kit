@@ -1,5 +1,12 @@
 # ControllerHandKit
 
+[![Unity 6](https://img.shields.io/badge/Unity-6000.0-000000?logo=unity&logoColor=white)](https://unity.com/releases/editor/archive)
+[![UPM](https://img.shields.io/badge/UPM-com.ram.controller--hand--kit-2563eb)](package.json)
+[![License: MIT](https://img.shields.io/badge/License-MIT-22c55e.svg)](LICENSE.md)
+[![GitHub release](https://img.shields.io/github/v/release/ramalingamthangamani/unity-controller-hand-kit?label=release)](https://github.com/ramalingamthangamani/unity-controller-hand-kit/releases)
+
+> **Controller Hand Kit** — hold physical VR controllers and see styled gloved hands instead of plastic controller meshes, for Unity 6.
+
 **Hold physical controllers, see hands.** The wearer picks up a Touch controller and what appears in
 the headset is a white gloved hand that closes around the instrument — not a plastic controller, and
 not a pink cartoon hand either.
@@ -13,7 +20,7 @@ interfaces.
 Package Manager ▸ **Add package from git URL** (or **Add package from disk…** pointing at `package.json`), or add to `Packages/manifest.json`:
 
 ```json
-"com.ram.controller-hand-kit": "https://github.com/ramalingamthangamani/Controller-Hand-Kit.git#v1.0.0"
+"com.ram.controller-hand-kit": "https://github.com/ramalingamthangamani/unity-controller-hand-kit.git#v1.0.0"
 ```
 
 You can also copy the package folder into `Assets/` or export a `.unitypackage` via **Tools ▸ Controller Hand Kit ▸ Export Controller Hand Kit Package…**.
@@ -260,3 +267,25 @@ any GameObject, and the controller meshes render over the hands in a project who
 | `… ▸ Apply Hand Style To Open Scene` | Assigns the material to the live hands, ensures a suppressor. Refuses loudly with no rig. |
 | `… ▸ Report Rig Hand Policy` | Read-only audit of every invariant above. |
 | `… ▸ Export Controller Hand Kit Package…` | Writes the folder out as a `.unitypackage`, without dependencies. |
+
+---
+
+## Requirements
+
+- Unity **6000.0** (Unity 6) or newer
+- An XR rig with tracked controllers
+- Meta XR SDK is optional - only the included adapter needs it
+
+## Documentation
+
+- [Documentation~/index.md](Documentation~/index.md) - full package guide
+- [CHANGELOG.md](CHANGELOG.md) - release history
+- [LICENSE.md](LICENSE.md) - MIT license
+
+## Contributing
+
+Issues and pull requests are welcome. For larger changes, please open an issue first so the approach can be discussed.
+
+## License
+
+MIT License — Copyright (c) 2026 VR Knee Surgery. See [LICENSE.md](LICENSE.md).
